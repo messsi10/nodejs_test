@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: test-nodejs-service-pm2
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: test-nodejs-service-pm2
+  strategy: {}
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        app: test-nodejs-service-pm2
+    spec:
+      containers:
+        - name: test-nodejs-service-pm2 
+          image: smeleshchyk/test_nodejs_service_pm2
+          ports:
+            - containerPort: 3000

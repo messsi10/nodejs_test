@@ -1,0 +1,6 @@
+apiVersion: v2
+name: test-nodejs-service
+description: A Helm chart for test-nodejs-service with PM2
+type: application
+version: 1.0.0
+appVersion: "1.0"

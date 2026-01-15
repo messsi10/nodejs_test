@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  creationTimestamp: null
+  name: test-nodejs-service-pm2
+spec:
+  ports:
+    - port: 80
+      protocol: TCP
+      targetPort: 3000
+  selector:
+    app: test-nodejs-service-pm2
+  type: LoadBalancer
+status:
+  loadBalancer: {}
